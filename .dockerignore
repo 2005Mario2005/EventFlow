@@ -1,0 +1,15 @@
+**/.git
+**/.github
+**/.vs
+**/.idea
+**/bin
+**/obj
+**/publish
+**/infra
+**/docs
+**/.env
+**/.env.*
+**/*.tfstate*
+**/*.tfplan
+**/terraform.tfvars
+**/local.settings.json

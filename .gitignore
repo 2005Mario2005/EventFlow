@@ -1,0 +1,28 @@
+# .NET build & IDE
+bin/
+obj/
+publish/
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+
+# Secrete si configurari locale
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+local.settings.json
+
+# Terraform (nu urcam state, planuri sau variabile private)
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+*.auto.tfvars
+crash.log
+
+# Arhive temporare
+*.zip
