@@ -31,7 +31,7 @@ $$
 2. **Numărul de coordonatori per post:** Calculat automat în funcție de ziua cu cel mai mare necesar de voluntari de pe acel post:
 
 $$
-C_{\text{post}} = \max_{\text{zi}} \max\left(1, \left\lceil \frac{N_{\text{post, zi}}}{15} \right\rceil\right)
+C_{\text{post}} = \max\left(1,\ \left\lceil \frac{\max_{\text{zi}} N_{\text{post, zi}}}{15} \right\rceil\right)
 $$
 
 3. **Verificare anti-fraudă și ferestre operaționale:** Ofertele nepreluate cu mai puțin de 5 zile înainte de start expiră automat. Evenimentele preluate trec prin starea `UnderVerification` și sunt publicate manual doar după validarea dovezilor. Înscrierile se închid cu 3–4 zile înainte; supervizorii și coordonatorii confirmă până la `48h`, iar voluntarii în fereastra `48h–24h`.
